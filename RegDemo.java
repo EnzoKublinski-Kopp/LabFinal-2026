@@ -1,7 +1,7 @@
 import java.io.IOException;
 
 /**
- * Driver application that runs the vehicle registration report workflow.
+ * Driver application for RegistrationMethods
  *
  * @author Enzo Kublinski Kopp
  * @version v1.0
@@ -10,7 +10,7 @@ import java.io.IOException;
 public class RegDemo {
 
     /**
-     * Registration methods demo that writes results to the output file.
+     * Executes registration analysis and then writes all of the results on an output file.
      *
      * @param args Command-line arguments.
      * @throws IOException If a file input or output error occurs.
