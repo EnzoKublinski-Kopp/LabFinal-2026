@@ -5,8 +5,7 @@ import java.io.PrintWriter;
 import java.util.Scanner;
 
 /**
- * Handles file input and output, registration parsing, and expiration flagging
- * for vehicle registration records.
+ * Handles file input and output, registration parsing, and expiration flagging for vehicle registration records.
  *
  * @author Enzo Kublinski Kopp
  * @version v1.0
@@ -47,7 +46,7 @@ public class RegistrationMethods
     }
 
     /**
-     * Counts and returns the number of data rows in the input CSV file, skipping the header line.
+     * Counts and returns the number of data rows in the input CSV file, and skipping the header line.
      *
      * @return The number of registration records in the file.
      * @throws IOException If the file cannot be opened or read.
@@ -74,9 +73,9 @@ public class RegistrationMethods
     }
 
     /**
-     * Reads records from the CSV file and populates the provided CarOwner array.
+     * Reads records from the CSV file and fills the provided CarOwner array.
      *
-     * @param inArray The array to populate with CarOwner objects.
+     * @param inArray The array to fill with CarOwner objects.
      * @throws IOException If the file cannot be opened or read.
      */
     public void processTextToArray(CarOwner[] inArray) throws IOException 
@@ -133,8 +132,7 @@ public class RegistrationMethods
     }
 
     /**
-     * Returns an array of owners whose registration is more than 12 months old
-     * relative to REG_YEAR and REG_MONTH.
+     * Returns an array of owners whose registration is more than 12 months old which is relative to REG_YEAR and REG_MONTH.
      *
      * @param inArray The full array of CarOwner records.
      * @return Array of CarOwner objects with expired registrations.
